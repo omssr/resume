@@ -7,7 +7,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>ResumeCraft Pro</title>
+  <title>Build Your Own FREE AI Resume Builder – ResumeCraft Pro</title>
   
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%234f46e5'/><stop offset='1' stop-color='%237c3aed'/></linearGradient></defs><circle cx='256' cy='256' r='248' fill='url(%23lg)'/><circle cx='256' cy='256' r='222' fill='none' stroke='%2338bdf8' stroke-width='8'/><text x='256' y='210' text-anchor='middle' font-size='84'>📄</text><text x='256' y='298' text-anchor='middle' font-family='Arial,sans-serif' font-size='32' font-weight='800' fill='%23ffffff'>RESUMECRAFT</text><text x='256' y='346' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%2338bdf8' letter-spacing='3'>PRO</text></svg>">
 
@@ -29,9 +29,9 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at 50% 35%, #1e1b4b 0%, #0f172a 60%, #0d1120 100%);
+      background: radial-gradient(circle at 50% 32%, #1e1b4b 0%, #0f172a 60%, #0d1120 100%);
       z-index: 100;
-      gap: 16px;
+      gap: 14px;
       padding: 24px;
       text-align: center;
       color: #ffffff;
@@ -68,6 +68,38 @@
       50% { transform: scale(1.06); }
     }
 
+    /* Beautiful Main Heading Styles */
+    .hero-heading {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #f8fafc;
+      line-height: 1.4;
+      max-width: 580px;
+      margin-top: 4px;
+      letter-spacing: -0.3px;
+    }
+
+    .badge-free {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 99px;
+      letter-spacing: 1px;
+      vertical-align: middle;
+      display: inline-block;
+      margin: 0 4px;
+      box-shadow: 0 2px 10px rgba(16, 185, 129, 0.35);
+    }
+
+    .brand-accent {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 800;
+    }
+
     .progress-track {
       width: 220px;
       height: 5px;
@@ -102,6 +134,13 @@
       z-index: 1;
       background: #0d1120;
     }
+
+    @media (max-width: 480px) {
+      .hero-heading {
+        font-size: 1.15rem;
+        max-width: 320px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -123,6 +162,11 @@
         <text x="256" y="346" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#38bdf8" letter-spacing="3">PRO</text>
       </svg>
     </div>
+
+    <!-- Your Heading -->
+    <h1 class="hero-heading">
+      Build Your Own <span class="badge-free">FREE</span> AI Resume Builder – <span class="brand-accent">ResumeCraft Pro</span>
+    </h1>
 
     <div class="progress-track">
       <div class="progress-bar"></div>
